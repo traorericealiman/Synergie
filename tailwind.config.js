@@ -1,0 +1,63 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          50: '#fef7ee',
+          100: '#fdedd6',
+          200: '#fad6ad',
+          300: '#f6b97a',
+          400: '#f19342',
+          500: '#ed7518',
+          600: '#de5b0d',
+          700: '#b8440b',
+          800: '#93360f',
+          900: '#772f10',
+        },
+        secondary: {
+          50: '#f0fdf4',
+          100: '#dcfce7',
+          200: '#bbf7d0',
+          300: '#86efac',
+          400: '#4ade80',
+          500: '#22c55e',
+          600: '#16a34a',
+          700: '#15803d',
+          800: '#166534',
+          900: '#14532d',
+        },
+        accent: {
+          50: '#fffbeb',
+          100: '#fef3c7',
+          200: '#fde68a',
+          300: '#fcd34d',
+          400: '#fbbf24',
+          500: '#f59e0b',
+          600: '#d97706',
+          700: '#b45309',
+          800: '#92400e',
+          900: '#78350f',
+        },
+        sand: {
+          50: '#faf9f7',
+          100: '#f5f3ef',
+          200: '#e8e4dc',
+          300: '#d4cdc0',
+          400: '#b8afa0',
+          500: '#9c9283',
+          600: '#847a6b',
+          700: '#6d6559',
+          800: '#5b5449',
+          900: '#4d473e',
+        },
+      },
+      fontFamily: {
+        display: ['Playfair Display', 'serif'],
+        sans: ['Inter', 'sans-serif'],
+      },
+    },
+  },
+  plugins: [],
+};
